@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Polar Reef Mobile Refrigeration Rentals | Baton Rouge, Louisiana</title>
+<meta name="description" content="24/7 refrigerated trailer and freezer rentals in Baton Rouge, LA. Emergency cold storage for restaurants, hurricane response, LSU tailgates, Mardi Gras, festivals, and medical facilities across Greater Baton Rouge.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<style>
+
+:root{
+    --navy:#08294B;
+    --blue:#38B6E8;
+    --light:#F3FAFE;
+    --dark:#112133;
+    --white:#ffffff;
+    --border:#d9edf7;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    color:var(--dark);
+    background:#fff;
+    overflow-x:hidden;
+}
+
+/* =========================
+   HEADER
+========================= */
+header{
+    position:sticky;
+    top:0;
+    z-index:999;
+    background:#fff;
+    border-bottom:1px solid rgba(0,0,0,.06);
+}
+
+.topbar{
+    max-width:1400px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:18px 5%;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-icon{
+    width:52px;
+    height:52px;
+    border-radius:10px;
+    background:linear-gradient(135deg,var(--blue),#7ee3ff);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    font-size:1.4rem;
+}
+
+.logo h2{
+    font-size:1.4rem;
+    line-height:1;
+    color:var(--navy);
+    font-weight:900;
+    text-transform:uppercase;
+}
+
+.logo span{
+    display:block;
+    font-size:.72rem;
+    color:#4d6b84;
+    letter-spacing:1px;
+    margin-top:4px;
+}
+
+nav{
+    display:flex;
+    gap:34px;
+}
+
+nav a{
+    text-decoration:none;
+    color:var(--navy);
+    font-size:.9rem;
+    font-weight:800;
+    text-transform:uppercase;
+    transition:.2s;
+}
+
+nav a:hover{
+    color:var(--blue);
+}
+
+.call-btn{
+    background:linear-gradient(135deg,var(--blue),#58d5ff);
+    color:#fff;
+    padding:14px 24px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:800;
+    font-size:.95rem;
+    box-shadow:0 8px 20px rgba(56,182,232,.28);
+    transition: transform 0.2s;
+}
+
+.call-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* =========================
+   HERO
+========================= */
+.hero{
+    position:relative;
+    min-height:720px;
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    overflow:hidden;
+}
+
+.hero-left{
+    position:relative;
+    padding:110px 7%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    background:
+        linear-gradient(rgba(8,41,75,.72),rgba(8,41,75,.72)),
+        url('https://images.unsplash.com/photo-1519003722824-194d4455a60c?q=80&w=2000&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+}
+
+.hero-left .location-tag{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:rgba(127,230,255,.15);
+    border:1px solid rgba(127,230,255,.4);
+    color:#7FE6FF;
+    padding:8px 16px;
+    border-radius:30px;
+    font-size:.8rem;
+    font-weight:800;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    width:max-content;
+    margin-bottom:24px;
+}
+
+.hero-left h1{
+    font-size:clamp(2.7rem,5vw,5.2rem);
+    line-height:1;
+    font-weight:900;
+    text-transform:uppercase;
+    max-width:850px;
+}
+
+.hero-left h1 span{
+    color:#7FE6FF;
+}
+
+.hero-left p{
+    margin-top:26px;
+    font-size:1.1rem;
+    max-width:650px;
+    color:#e5f6ff;
+    line-height:1.8;
+}
+
+.hero-buttons{
+    margin-top:40px;
+    display:flex;
+    gap:18px;
+    flex-wrap:wrap;
+}
+
+.primary-btn{
+    background:linear-gradient(135deg,var(--blue),#66ddff);
+    color:#fff;
+    padding:18px 32px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:800;
+    text-transform:uppercase;
+    letter-spacing:.5px;
+    box-shadow:0 10px 25px rgba(56,182,232,.35);
+    transition: transform 0.2s;
+    border:none;
+    cursor:pointer;
+    font-family:inherit;
+    font-size:inherit;
+}
+
+.primary-btn:hover {
+    transform: translateY(-2px);
+}
+
+.secondary-btn{
+    border:2px solid rgba(255,255,255,.7);
+    color:#fff;
+    padding:18px 32px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:800;
+    text-transform:uppercase;
+    transition: background 0.2s, color 0.2s;
+    background:transparent;
+    cursor:pointer;
+    font-family:inherit;
+    font-size:inherit;
+}
+
+.secondary-btn:hover {
+    background: #fff;
+    color: var(--navy);
+}
+
+.hero-right{
+    background:linear-gradient(180deg,#f8fdff,#eef9ff);
+    position:relative;
+    padding:60px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.hero-card{
+    width:100%;
+    max-width:520px;
+    background:#fff;
+    border-radius:28px;
+    overflow:hidden;
+    box-shadow:0 30px 60px rgba(10,40,70,.12);
+    border:1px solid rgba(0,0,0,.04);
+}
+
+.hero-card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.hero-card-content{
+    padding:34px;
+}
+
+.hero-card-content h3{
+    font-size:2rem;
+    color:var(--navy);
+    margin-bottom:14px;
+    font-weight:900;
+    text-transform:uppercase;
+}
+
+.hero-card-content p{
+    color:#516579;
+    line-height:1.8;
+}
+
+.features{
+    margin-top:28px;
+    display:grid;
+    gap:16px;
+}
+
+.feature{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    font-weight:700;
+    color:var(--navy);
+}
+
+.feature i{
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    background:#dff7ff;
+    color:var(--blue);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* =========================
+   EMERGENCY STRIP
+========================= */
+.alert-strip{
+    background:linear-gradient(90deg,var(--blue),#6ddfff);
+    color:#fff;
+    padding:20px;
+    text-align:center;
+    font-weight:800;
+    text-transform:uppercase;
+    letter-spacing:.8px;
+    font-size:.95rem;
+}
+
+/* =========================
+   SERVICES
+========================= */
+.services{
+    padding:100px 5%;
+    background:#fff;
+}
+
+.section-header{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.section-header h2{
+    font-size:3rem;
+    color:var(--navy);
+    text-transform:uppercase;
+    font-weight:900;
+}
+
+.section-header p{
+    max-width:720px;
+    margin:18px auto 0;
+    color:#5f7387;
+    line-height:1.8;
+}
+
+.service-grid{
+    max-width:1400px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:28px;
+}
+
+.service-card{
+    background:#fff;
+    border-radius:20px;
+    padding:42px 30px;
+    border:1px solid var(--border);
+    transition:.25s ease;
+    box-shadow:0 8px 25px rgba(0,0,0,.04);
+}
+
+.service-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 25px 50px rgba(10,40,70,.1);
+}
+
+.service-icon{
+    width:78px;
+    height:78px;
+    border-radius:18px;
+    background:#e8f9ff;
+    color:var(--blue);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:2rem;
+    margin-bottom:28px;
+}
+
+.service-card h3{
+    color:var(--navy);
+    font-size:1.2rem;
+    font-weight:800;
+    text-transform:uppercase;
+    margin-bottom:16px;
+}
+
+.service-card p{
+    color:#5f7387;
+    line-height:1.8;
+    font-size:.95rem;
+}
+
+/* =========================
+   PROCESS (HOW IT WORKS)
+========================= */
+.process{
+    padding:100px 5%;
+    background:var(--light);
+}
+
+.process-grid{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px;
+    text-align:center;
+}
+
+.process-step{
+    position:relative;
+}
+
+.process-step-number{
+    width:64px;
+    height:64px;
+    background:var(--blue);
+    color:#fff;
+    font-size:1.8rem;
+    font-weight:900;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    margin:0 auto 24px;
+    box-shadow:0 10px 20px rgba(56,182,232,.3);
+}
+
+.process-step h3{
+    color:var(--navy);
+    font-size:1.4rem;
+    font-weight:800;
+    text-transform:uppercase;
+    margin-bottom:16px;
+}
+
+.process-step p{
+    color:#5f7387;
+    line-height:1.8;
+}
+
+/* =========================
+   SPLIT SECTION
+========================= */
+.split-section{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    min-height:650px;
+}
+
+.split-image{
+    background:
+    linear-gradient(rgba(8,41,75,.45),rgba(8,41,75,.45)),
+    url('https://images.unsplash.com/photo-1565891741441-64926e441838?q=80&w=1800&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+}
+
+.split-content{
+    padding:90px 8%;
+    background:#fff;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.split-content h2{
+    font-size:3rem;
+    color:var(--navy);
+    font-weight:900;
+    text-transform:uppercase;
+    margin-bottom:28px;
+}
+
+.split-content p{
+    color:#54687b;
+    line-height:1.9;
+    margin-bottom:24px;
+}
+
+.checks{
+    display:grid;
+    gap:18px;
+    margin:24px 0 38px;
+}
+
+.check{
+    display:flex;
+    gap:16px;
+    align-items:flex-start;
+}
+
+.check i{
+    color:var(--blue);
+    margin-top:4px;
+}
+
+/* =========================
+   COVERAGE AREA
+========================= */
+.coverage{
+    padding:100px 5%;
+    background:#fff;
+}
+
+.coverage-grid{
+    max-width:1100px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.coverage-item{
+    background:var(--light);
+    border:1px solid var(--border);
+    padding:22px 18px;
+    border-radius:12px;
+    text-align:center;
+    font-weight:800;
+    color:var(--navy);
+    text-transform:uppercase;
+    font-size:.92rem;
+    transition: transform .2s, background .2s;
+}
+
+.coverage-item:hover{
+    transform:translateY(-3px);
+    background:#e8f9ff;
+}
+
+.coverage-item i{
+    color:var(--blue);
+    margin-right:8px;
+}
+
+/* =========================
+   FAQ SECTION
+========================= */
+.faq-section{
+    padding:100px 5%;
+    background:var(--light);
+}
+
+.faq-grid{
+    max-width:900px;
+    margin:auto;
+    display:grid;
+    gap:20px;
+}
+
+.faq-item{
+    background:#fff;
+    border-radius:12px;
+    padding:30px;
+    border:1px solid var(--border);
+    box-shadow:0 4px 15px rgba(0,0,0,.02);
+}
+
+.faq-item h3{
+    color:var(--navy);
+    font-size:1.1rem;
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+.faq-item p{
+    color:#5f7387;
+    line-height:1.8;
+    font-size:.95rem;
+}
+
+/* =========================
+   CTA BAND
+========================= */
+.cta-band{
+    background:var(--navy);
+    color:#fff;
+    padding:70px 5%;
+    text-align:center;
+}
+
+.cta-band h2{
+    font-size:2.6rem;
+    font-weight:900;
+    text-transform:uppercase;
+}
+
+.cta-band p{
+    max-width:760px;
+    margin:18px auto 34px;
+    line-height:1.8;
+    color:#d5e9f8;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer{
+    background:#071b31;
+    color:#fff;
+    padding:80px 5% 30px;
+}
+
+.footer-grid{
+    max-width:1400px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr 1fr;
+    gap:50px;
+}
+
+.footer-col h4{
+    font-size:1rem;
+    text-transform:uppercase;
+    margin-bottom:24px;
+    color:#fff;
+    position:relative;
+}
+
+.footer-col h4::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-10px;
+    width:50px;
+    height:3px;
+    background:var(--blue);
+}
+
+.footer-col p,
+.footer-col li{
+    color:#adc3d6;
+    line-height:2;
+    font-size:.95rem;
+}
+
+.footer-col ul{
+    list-style:none;
+}
+
+.footer-col a{
+    text-decoration:none;
+    color:#adc3d6;
+    transition: color 0.2s;
+}
+
+.footer-col a:hover {
+    color: var(--blue);
+}
+
+.socials{
+    display:flex;
+    gap:14px;
+    margin-top:22px;
+}
+
+.socials a{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:#102947;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    transition: background 0.2s;
+}
+
+.socials a:hover {
+    background: var(--blue);
+}
+
+.copyright{
+    max-width:1400px;
+    margin:50px auto 0;
+    border-top:1px solid rgba(255,255,255,.08);
+    padding-top:26px;
+    text-align:center;
+    color:#8aa5bb;
+    font-size:.85rem;
+}
+
+/* =========================
+   QUOTE MODAL
+========================= */
+.modal-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(8,27,49,.7);
+    backdrop-filter:blur(4px);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    z-index:9999;
+    padding:20px;
+    overflow-y:auto;
+}
+
+.modal-overlay.active{
+    display:flex;
+}
+
+.modal{
+    background:#fff;
+    border-radius:20px;
+    max-width:560px;
+    width:100%;
+    padding:42px;
+    position:relative;
+    box-shadow:0 30px 80px rgba(0,0,0,.3);
+    max-height:90vh;
+    overflow-y:auto;
+}
+
+.modal-close{
+    position:absolute;
+    top:18px;
+    right:18px;
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    background:#f1f5f9;
+    border:none;
+    cursor:pointer;
+    color:var(--navy);
+    font-size:1.1rem;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition: background .2s;
+}
+
+.modal-close:hover{
+    background:#e2e8f0;
+}
+
+.modal h2{
+    color:var(--navy);
+    font-size:1.8rem;
+    text-transform:uppercase;
+    font-weight:900;
+    margin-bottom:8px;
+}
+
+.modal-subtitle{
+    color:#5f7387;
+    margin-bottom:28px;
+    font-size:.95rem;
+    line-height:1.6;
+}
+
+.form-row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+    margin-bottom:14px;
+}
+
+.form-group{
+    margin-bottom:14px;
+}
+
+.form-group label{
+    display:block;
+    color:var(--navy);
+    font-weight:700;
+    font-size:.85rem;
+    text-transform:uppercase;
+    margin-bottom:6px;
+    letter-spacing:.5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    width:100%;
+    padding:12px 14px;
+    border:1px solid var(--border);
+    border-radius:8px;
+    font-family:inherit;
+    font-size:.95rem;
+    color:var(--dark);
+    background:#fff;
+    transition: border-color .2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+    outline:none;
+    border-color:var(--blue);
+}
+
+.form-group textarea{
+    resize:vertical;
+    min-height:80px;
+}
+
+.submit-btn{
+    width:100%;
+    background:linear-gradient(135deg,var(--blue),#66ddff);
+    color:#fff;
+    padding:16px;
+    border-radius:10px;
+    border:none;
+    font-weight:800;
+    text-transform:uppercase;
+    letter-spacing:.5px;
+    cursor:pointer;
+    font-family:inherit;
+    font-size:1rem;
+    box-shadow:0 10px 25px rgba(56,182,232,.3);
+    transition: transform .2s;
+    margin-top:8px;
+}
+
+.submit-btn:hover:not(:disabled){
+    transform:translateY(-2px);
+}
+
+.submit-btn:disabled{
+    opacity:.6;
+    cursor:not-allowed;
+}
+
+.form-message{
+    margin-top:16px;
+    padding:14px;
+    border-radius:8px;
+    font-size:.9rem;
+    text-align:center;
+    display:none;
+}
+
+.form-message.success{
+    display:block;
+    background:#d1fae5;
+    color:#065f46;
+}
+
+.form-message.error{
+    display:block;
+    background:#fee2e2;
+    color:#991b1b;
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media(max-width:1100px){
+    .hero{ grid-template-columns:1fr; }
+    .service-grid{ grid-template-columns:repeat(2,1fr); }
+    .split-section{ grid-template-columns:1fr; }
+    .split-image{ min-height:400px; }
+    .footer-grid{ grid-template-columns:1fr 1fr; }
+    .process-grid{ grid-template-columns:1fr; gap: 50px; }
+    .coverage-grid{ grid-template-columns:repeat(2,1fr); }
+}
+
+@media(max-width:768px){
+    nav{ display:none; }
+    .topbar{ flex-wrap:wrap; gap:18px; }
+    .call-btn{ width:100%; text-align:center; }
+    .hero-left{ padding:90px 7%; }
+    .hero-right{ padding:28px; }
+    .hero-card img{ height:240px; }
+    .service-grid{ grid-template-columns:1fr; }
+    .section-header h2, .split-content h2, .cta-band h2{ font-size:2rem; }
+    .footer-grid{ grid-template-columns:1fr; }
+    .hero-buttons{ flex-direction:column; }
+    .primary-btn, .secondary-btn{ width:100%; text-align:center; }
+    .modal{ padding:28px 22px; }
+    .form-row{ grid-template-columns:1fr; }
+    .coverage-grid{ grid-template-columns:1fr; }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <div class="topbar">
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-snowflake"></i>
+            </div>
+            <div>
+                <h2>Polar Reef</h2>
+                <span>BATON ROUGE REFRIGERATION RENTALS</span>
+            </div>
+        </div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#services">Rental Units</a>
+            <a href="#emergency">Emergency Service</a>
+            <a href="#coverage">Coverage</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a href="tel:" class="call-btn" data-phone-link>
+            <i class="fa-solid fa-phone"></i> CALL: <span data-phone-display></span>
+        </a>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-left">
+        <span class="location-tag"><i class="fa-solid fa-location-dot"></i> Serving Greater Baton Rouge, Louisiana</span>
+        <h1>
+            Cold Storage Delivered To
+            <span>Baton Rouge, Fast.</span>
+        </h1>
+        <p>
+            Refrigerated trailer and freezer rentals for Baton Rouge restaurants,
+            LSU tailgates, Mardi Gras krewes, festivals, hurricane recovery,
+            petrochemical plants, and medical facilities. Bayou-tough cooling
+            built for Louisiana heat and humidity.
+        </p>
+        <div class="hero-buttons">
+            <a href="tel:" class="primary-btn" data-phone-link>Rent A Unit</a>
+            <button type="button" class="secondary-btn" data-open-quote>Get A Quote</button>
+        </div>
+    </div>
+    <div class="hero-right">
+        <div class="hero-card">
+            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1600&auto=format&fit=crop" alt="Refrigerated Trailer in Baton Rouge">
+            <div class="hero-card-content">
+                <h3>24/7 Mobile Refrigeration</h3>
+                <p>
+                    Reliable refrigerated trailer rentals across East Baton Rouge,
+                    Livingston, Ascension, and West Baton Rouge Parishes —
+                    with rapid deployment and precision temperature control.
+                </p>
+                <div class="features">
+                    <div class="feature"><i class="fa-solid fa-check"></i> Hurricane &amp; Storm Response</div>
+                    <div class="feature"><i class="fa-solid fa-check"></i> Freezer &amp; Cooler Units</div>
+                    <div class="feature"><i class="fa-solid fa-check"></i> LSU Tailgate &amp; Festival Rentals</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="alert-strip" id="emergency">
+    Hurricane Season Or Restaurant Breakdown? Rapid Trailer Delivery Across Baton Rouge — 24/7.
+</div>
+
+<section class="services" id="services">
+    <div class="section-header">
+        <h2>Our Baton Rouge Rental Fleet</h2>
+        <p>
+            Commercial-grade refrigeration units built for Louisiana's heat, humidity,
+            and storm seasons. From Tiger Stadium tailgates to Mid City restaurant
+            breakdowns and petrochemical plant turnarounds, we keep Baton Rouge cold.
+        </p>
+    </div>
+    <div class="service-grid">
+        <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-trailer"></i></div>
+            <h3>Tailgate &amp; Event Coolers</h3>
+            <p>Compact refrigerated trailers for LSU game days, Spanish Town Mardi Gras parades, Bayou Country Superfest, and outdoor catering across the Capital Region.</p>
+        </div>
+        <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-temperature-low"></i></div>
+            <h3>Freezer Trailers</h3>
+            <p>Low-temperature mobile freezers for crawfish boils, seafood distributors, grocery overflow, and pharmaceutical storage at Baton Rouge medical facilities.</p>
+        </div>
+        <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-truck-fast"></i></div>
+            <h3>Hurricane &amp; Emergency</h3>
+            <p>Fast-response refrigeration for power outages, storm recovery, restaurant compressor failures, and business continuity along the Mississippi River corridor.</p>
+        </div>
+        <div class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-calendar-days"></i></div>
+            <h3>Long-Term Leasing</h3>
+            <p>Monthly rental solutions for Baton Rouge restaurants, ExxonMobil &amp; petrochemical contractors, construction sites, and seasonal catering operations.</p>
+        </div>
+    </div>
+</section>
+
+<section class="process">
+    <div class="section-header">
+        <h2>How It Works</h2>
+        <p>From Downtown Baton Rouge to Prairieville, getting cold storage on-site is fast and stress-free.</p>
+    </div>
+    <div class="process-grid">
+        <div class="process-step">
+            <div class="process-step-number">1</div>
+            <h3>Call Or Quote</h3>
+            <p>Reach our Baton Rouge dispatch team 24/7. Tell us your temperature requirements, delivery address, and timeline — we'll match you with the right unit and confirm pricing.</p>
+        </div>
+        <div class="process-step">
+            <div class="process-step-number">2</div>
+            <h3>Rapid Delivery</h3>
+            <p>We deliver across Greater Baton Rouge — typically within 2–4 hours for emergencies. Our drivers spot the trailer, level it, and connect to your power source.</p>
+        </div>
+        <div class="process-step">
+            <div class="process-step-number">3</div>
+            <h3>Stay Cold</h3>
+            <p>Load up your inventory and let the unit run. When your event or rental window ends, give us a call and we'll handle pickup the same day.</p>
+        </div>
+    </div>
+</section>
+
+<section class="split-section">
+    <div class="split-image"></div>
+    <div class="split-content">
+        <h2>Built For Louisiana Conditions</h2>
+        <p>
+            Baton Rouge weather doesn't play around — triple-digit summers, 90%
+            humidity, and hurricane season from June through November. Every
+            unit in our fleet is professionally maintained and engineered to
+            hold temperature in the toughest Gulf Coast conditions.
+        </p>
+        <div class="checks">
+            <div class="check"><i class="fa-solid fa-circle-check"></i> <div>Heavy-duty insulation rated for sustained Louisiana summer heat.</div></div>
+            <div class="check"><i class="fa-solid fa-circle-check"></i> <div>Quiet operation suitable for downtown restaurants, hotels, and weddings.</div></div>
+            <div class="check"><i class="fa-solid fa-circle-check"></i> <div>Storm-ready emergency dispatch during hurricane season and power outages.</div></div>
+            <div class="check"><i class="fa-solid fa-circle-check"></i> <div>Locally based dispatch — no waiting on out-of-state delivery trucks.</div></div>
+        </div>
+        <button type="button" class="primary-btn" data-open-quote style="width:max-content;">
+            Request Availability
+        </button>
+    </div>
+</section>
+
+<section class="coverage" id="coverage">
+    <div class="section-header">
+        <h2>Service Area</h2>
+        <p>We deliver refrigerated trailers across East Baton Rouge, Livingston, Ascension, West Baton Rouge, Iberville, and Pointe Coupee Parishes.</p>
+    </div>
+    <div class="coverage-grid">
+        <div class="coverage-item"><i class="fa-solid fa-location-dot"></i>Baton Rouge</div>
+        <div class="coverage-item"><i class="fa-solid fa-location-dot"></i>Baker</div>
+        <div class="coverage-item"><i class="fa-solid fa-location-dot"></i>Zachary</div>
+        <div class="coverage-item"><i class="fa-solid fa-location-dot"></i>Central</div>
+        <div class="coverage-item"><i class="fa-solid fa-location-dot"></i>Denham Springs</div>
+        <div class="coverage-item"><i class="fa-solid fa-location-dot"></i>Walker</div>
+        <div class="coverage-item"><i class="fa-solid fa-location-dot"></i>Livingston</div>
+        <div class="coverage-item"><i class="fa-solid fa-location-dot"></i>Gonzales</div>
+        <div class="coverage-item"><i class="fa-solid fa-location-dot"></i>Prairieville</div>
+        <div class="coverage-item"><i class="fa-solid fa-location-dot"></i>Port Allen</div>
+        <div class="coverage-item"><i class="fa-solid fa-location-dot"></i>Plaquemine</div>
+        <div class="coverage-item"><i class="fa-solid fa-location-dot"></i>Addis</div>
+    </div>
+</section>
+
+<section class="faq-section">
+    <div class="section-header">
+        <h2>Frequently Asked Questions</h2>
+        <p>Common questions from Baton Rouge restaurants, event planners, and facility managers.</p>
+    </div>
+    <div class="faq-grid">
+        <div class="faq-item">
+            <h3>How fast can you deliver in Baton Rouge during an emergency?</h3>
+            <p>For restaurant breakdowns, hospital cold storage failures, and storm-related outages anywhere from Downtown Baton Rouge to Gonzales and Denham Springs, we typically have a unit on-site and cooling within 2 to 4 hours. During hurricane warnings we pre-stage units locally for faster response.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Do you rent for LSU game days and tailgates?</h3>
+            <p>Absolutely. We rent refrigerated trailers and freezer units for LSU football tailgates around Tiger Stadium, alumni events, fraternity row gatherings, and large catered viewing parties. Reserve early — Saturdays in the fall book out fast.</p>
+        </div>
+        <div class="faq-item">
+            <h3>What kind of power do I need on-site?</h3>
+            <p>Most of our standard event coolers run on a dedicated 110V/20 Amp circuit. Larger freezer trailers and long-term industrial units require 220V or a generator. If you're renting for a tailgate or rural delivery, we can package a generator with your unit.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Can you handle Mardi Gras, Bayou Country Superfest, and large festivals?</h3>
+            <p>Yes. We service krewes, festival organizers, and event production teams across Baton Rouge, New Roads, and the surrounding parishes. We're experienced with permitting requirements and tight downtown parade-route logistics.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Do you serve petrochemical plant turnarounds along the river?</h3>
+            <p>Yes. We support turnaround contractors at ExxonMobil, Dow, Shintech, and other plants along the Mississippi River corridor with long-term refrigerated and freezer trailer rentals for crew commissaries and on-site meal service.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Do you provide shelving inside the trailers?</h3>
+            <p>Yes — all of our walk-in trailers come equipped with heavy-duty, commercial-grade shelving to help you organize food, beverages, seafood, or medical supplies efficiently.</p>
+        </div>
+    </div>
+</section>
+
+<section class="cta-band" id="contact">
+    <h2>Need Cold Storage In Baton Rouge?</h2>
+    <p>
+        From a busted walk-in at a Highland Road restaurant to a hurricane evacuation
+        cold-chain plan, Polar Reef is Baton Rouge's 24/7 refrigerated trailer partner.
+        Call us or request a quote and we'll get a unit rolling.
+    </p>
+    <a href="tel:" class="primary-btn" data-phone-link>Call Dispatch Now</a>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <div class="logo" style="margin-bottom:24px;">
+                <div class="logo-icon"><i class="fa-solid fa-snowflake"></i></div>
+                <div>
+                    <h2 style="color:#fff;">Polar Reef</h2>
+                    <span style="color:#8fb7d2;">BATON ROUGE REFRIGERATION</span>
+                </div>
+            </div>
+            <p>Baton Rouge's locally dispatched mobile refrigerator and freezer trailer rental company. Serving restaurants, festivals, medical facilities, and industrial sites across the Capital Region.</p>
+            <div class="socials">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+                <li><a href="#services">Emergency Refrigeration</a></li>
+                <li><a href="#services">Cooler Trailer Rentals</a></li>
+                <li><a href="#services">Freezer Rentals</a></li>
+                <li><a href="#services">LSU Tailgate Rentals</a></li>
+                <li><a href="#services">Long-Term Leasing</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Coverage</h4>
+            <ul>
+                <li><a href="#coverage">Baton Rouge</a></li>
+                <li><a href="#coverage">Denham Springs</a></li>
+                <li><a href="#coverage">Gonzales / Prairieville</a></li>
+                <li><a href="#coverage">Zachary / Baker</a></li>
+                <li><a href="#coverage">Port Allen / Plaquemine</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+                <li><a href="tel:" data-phone-link><span data-phone-display></span></a></li>
+                <li>dispatch@polarreefbr.com</li>
+                <li>Baton Rouge, Louisiana 70808</li>
+                <li>24/7 Emergency Support</li>
+            </ul>
+        </div>
+    </div>
+    <div class="copyright">
+        &copy; 2026 Polar Reef Mobile Refrigeration Rentals &mdash; Baton Rouge, LA. All Rights Reserved.
+    </div>
+</footer>
+
+<!-- =========================
+     QUOTE MODAL
+========================= -->
+<div class="modal-overlay" id="quoteModal" role="dialog" aria-modal="true" aria-labelledby="quoteTitle">
+    <div class="modal">
+        <button type="button" class="modal-close" aria-label="Close" data-close-quote>
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <h2 id="quoteTitle">Get A Baton Rouge Quote</h2>
+        <p class="modal-subtitle">Tell us what you need cooled and where. We'll get back to you with availability and pricing — usually within an hour during business hours.</p>
+
+        <form id="quoteForm" novalidate>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="qName">Name</label>
+                    <input type="text" id="qName" name="name" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                    <label for="qPhone">Phone</label>
+                    <input type="tel" id="qPhone" name="phone" required autocomplete="tel">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="qEmail">Email</label>
+                <input type="email" id="qEmail" name="email" required autocomplete="email">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="qCity">Delivery City</label>
+                    <input type="text" id="qCity" name="city" placeholder="e.g. Baton Rouge, Gonzales" required>
+                </div>
+                <div class="form-group">
+                    <label for="qUnit">Unit Type</label>
+                    <select id="qUnit" name="unitType" required>
+                        <option value="">Select...</option>
+                        <option value="Refrigerated Trailer">Refrigerated Trailer</option>
+                        <option value="Freezer Trailer">Freezer Trailer</option>
+                        <option value="Event Cooler">Event / Tailgate Cooler</option>
+                        <option value="Emergency / Breakdown">Emergency / Breakdown</option>
+                        <option value="Long-Term Lease">Long-Term Lease</option>
+                        <option value="Not Sure">Not Sure</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="qStart">Start Date</label>
+                    <input type="date" id="qStart" name="startDate">
+                </div>
+                <div class="form-group">
+                    <label for="qDuration">Rental Length</label>
+                    <select id="qDuration" name="duration">
+                        <option value="">Select...</option>
+                        <option value="1 Day">1 Day</option>
+                        <option value="Weekend">Weekend</option>
+                        <option value="1 Week">1 Week</option>
+                        <option value="1 Month">1 Month</option>
+                        <option value="Long-Term">Long-Term / Ongoing</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="qDetails">Details</label>
+                <textarea id="qDetails" name="details" placeholder="Event type, temperature needs, power source, special access notes..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn" id="qSubmit">
+                <i class="fa-solid fa-paper-plane"></i> Send Quote Request
+            </button>
+
+            <div class="form-message" id="qMessage"></div>
+        </form>
+    </div>
+</div>
+
+<script>
+/* =========================================================
+   CONFIG — Twilio phone & Google Sheets endpoint
+   ---------------------------------------------------------
+   PHONE_NUMBER: Set this to your Twilio-purchased Baton Rouge
+                 number (area code 225). Calls to this number
+                 are routed inside the Twilio Console (Phone
+                 Numbers > Active Numbers > [number] > Voice
+                 Configuration > Forward to your cell / IVR /
+                 TwiML app). The site displays this number and
+                 powers all "Call" buttons + tel: links.
+
+   GOOGLE_SHEETS_ENDPOINT: Set this to the Web App URL of a
+                 Google Apps Script bound to your Quotes sheet.
+                 See SETUP.md for the Apps Script template.
+========================================================= */
+const POLAR_REEF_CONFIG = {
+    PHONE_NUMBER: "+12255550100",          // Twilio number (E.164)
+    PHONE_DISPLAY: "(225) 555-0100",       // Pretty display version
+    GOOGLE_SHEETS_ENDPOINT: "https://script.google.com/macros/s/REPLACE_WITH_DEPLOYMENT_ID/exec"
+};
+
+/* Apply phone number to every tel: link and display span */
+(function applyPhone(){
+    document.querySelectorAll('[data-phone-link]').forEach(el => {
+        el.setAttribute('href', 'tel:' + POLAR_REEF_CONFIG.PHONE_NUMBER);
+    });
+    document.querySelectorAll('[data-phone-display]').forEach(el => {
+        el.textContent = POLAR_REEF_CONFIG.PHONE_DISPLAY;
+    });
+})();
+
+/* Quote modal open / close */
+const modal = document.getElementById('quoteModal');
+document.querySelectorAll('[data-open-quote]').forEach(btn => {
+    btn.addEventListener('click', () => {
+        modal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    });
+});
+document.querySelectorAll('[data-close-quote]').forEach(btn => {
+    btn.addEventListener('click', closeModal);
+});
+modal.addEventListener('click', (e) => {
+    if (e.target === modal) closeModal();
+});
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal.classList.contains('active')) closeModal();
+});
+function closeModal(){
+    modal.classList.remove('active');
+    document.body.style.overflow = '';
+}
+
+/* Quote form submission -> Google Sheets (Apps Script Web App) */
+const form = document.getElementById('quoteForm');
+const submitBtn = document.getElementById('qSubmit');
+const msgEl = document.getElementById('qMessage');
+
+form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    msgEl.className = 'form-message';
+    msgEl.textContent = '';
+
+    const data = {
+        timestamp: new Date().toISOString(),
+        name: form.name.value.trim(),
+        phone: form.phone.value.trim(),
+        email: form.email.value.trim(),
+        city: form.city.value.trim(),
+        unitType: form.unitType.value,
+        startDate: form.startDate.value,
+        duration: form.duration.value,
+        details: form.details.value.trim(),
+        source: 'polarreefbr.com'
+    };
+
+    if (!data.name || !data.phone || !data.email || !data.city || !data.unitType) {
+        msgEl.className = 'form-message error';
+        msgEl.textContent = 'Please fill in all required fields.';
+        return;
+    }
+
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+
+    try {
+        // Apps Script Web Apps don't support custom CORS preflights cleanly,
+        // so we POST as text/plain to avoid preflight and parse JSON server-side.
+        await fetch(POLAR_REEF_CONFIG.GOOGLE_SHEETS_ENDPOINT, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify(data)
+        });
+
+        msgEl.className = 'form-message success';
+        msgEl.textContent = 'Thanks! Your quote request was sent. We\'ll be in touch shortly.';
+        form.reset();
+    } catch (err) {
+        msgEl.className = 'form-message error';
+        msgEl.textContent = 'Something went wrong. Please call us at ' + POLAR_REEF_CONFIG.PHONE_DISPLAY + '.';
+    } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Send Quote Request';
+    }
+});
+</script>
+
+</body>
+</html>
