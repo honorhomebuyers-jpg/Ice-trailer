@@ -2,7 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+<meta name="theme-color" content="#08294B"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="format-detection" content="telephone=yes"/>
 <title>Polar Reef Mobile Refrigeration Rentals | Baton Rouge, Louisiana</title>
 <meta name="description" content="24/7 refrigerated trailer and freezer rentals in Baton Rouge, LA. Emergency cold storage for restaurants, hurricane response, LSU tailgates, Mardi Gras, festivals, and medical facilities across Greater Baton Rouge.">
 
@@ -56,6 +60,7 @@ header{
     align-items:center;
     justify-content:space-between;
     padding:18px 5%;
+    position:relative;
 }
 
 .logo{
@@ -110,6 +115,12 @@ nav a:hover{
     color:var(--blue);
 }
 
+.header-actions{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
 .call-btn{
     background:linear-gradient(135deg,var(--blue),#58d5ff);
     color:#fff;
@@ -120,11 +131,44 @@ nav a:hover{
     font-size:.95rem;
     box-shadow:0 8px 20px rgba(56,182,232,.28);
     transition: transform 0.2s;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    white-space:nowrap;
 }
 
 .call-btn:hover {
     transform: translateY(-2px);
 }
+
+.call-btn-short{ display:none; }
+
+.hamburger{
+    display:none;
+    width:44px;
+    height:44px;
+    border:none;
+    background:transparent;
+    cursor:pointer;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:5px;
+    padding:0;
+    border-radius:8px;
+}
+
+.hamburger span{
+    width:24px;
+    height:3px;
+    background:var(--navy);
+    border-radius:2px;
+    transition: transform .25s, opacity .25s;
+}
+
+.hamburger.open span:nth-child(1){ transform:translateY(8px) rotate(45deg); }
+.hamburger.open span:nth-child(2){ opacity:0; }
+.hamburger.open span:nth-child(3){ transform:translateY(-8px) rotate(-45deg); }
 
 /* =========================
    HERO
@@ -778,14 +822,16 @@ footer{
 .form-group select,
 .form-group textarea{
     width:100%;
-    padding:12px 14px;
+    padding:14px;
     border:1px solid var(--border);
     border-radius:8px;
     font-family:inherit;
-    font-size:.95rem;
+    font-size:16px; /* >=16px prevents iOS Safari from auto-zooming on focus */
     color:var(--dark);
     background:#fff;
     transition: border-color .2s;
+    -webkit-appearance:none;
+    appearance:none;
 }
 
 .form-group input:focus,
@@ -855,27 +901,132 @@ footer{
     .hero{ grid-template-columns:1fr; }
     .service-grid{ grid-template-columns:repeat(2,1fr); }
     .split-section{ grid-template-columns:1fr; }
-    .split-image{ min-height:400px; }
+    .split-image{ min-height:340px; }
     .footer-grid{ grid-template-columns:1fr 1fr; }
     .process-grid{ grid-template-columns:1fr; gap: 50px; }
-    .coverage-grid{ grid-template-columns:repeat(2,1fr); }
+    .coverage-grid{ grid-template-columns:repeat(3,1fr); }
+}
+
+@media(max-width:900px){
+    .topbar{ padding:14px 5%; }
+
+    /* Drawer-style mobile nav */
+    nav{
+        position:absolute;
+        top:100%;
+        left:0;
+        right:0;
+        background:#fff;
+        flex-direction:column;
+        gap:0;
+        padding:8px 5% 16px;
+        border-bottom:1px solid rgba(0,0,0,.08);
+        box-shadow:0 12px 24px rgba(8,41,75,.08);
+        max-height:0;
+        overflow:hidden;
+        transition: max-height .3s ease, padding .3s ease;
+    }
+    nav.open{
+        max-height:420px;
+        padding:8px 5% 16px;
+    }
+    nav a{
+        padding:14px 4px;
+        border-bottom:1px solid rgba(0,0,0,.05);
+        font-size:.95rem;
+    }
+    nav a:last-child{ border-bottom:none; }
+
+    .hamburger{ display:flex; }
+    .call-btn{ padding:12px 16px; font-size:.85rem; }
+    .call-btn-label{ display:none; }
+    .call-btn-short{ display:inline; }
+
+    .logo h2{ font-size:1.2rem; }
+    .logo span{ font-size:.65rem; }
+    .logo-icon{ width:44px; height:44px; font-size:1.2rem; }
 }
 
 @media(max-width:768px){
-    nav{ display:none; }
-    .topbar{ flex-wrap:wrap; gap:18px; }
-    .call-btn{ width:100%; text-align:center; }
-    .hero-left{ padding:90px 7%; }
-    .hero-right{ padding:28px; }
-    .hero-card img{ height:240px; }
-    .service-grid{ grid-template-columns:1fr; }
-    .section-header h2, .split-content h2, .cta-band h2{ font-size:2rem; }
-    .footer-grid{ grid-template-columns:1fr; }
-    .hero-buttons{ flex-direction:column; }
-    .primary-btn, .secondary-btn{ width:100%; text-align:center; }
-    .modal{ padding:28px 22px; }
-    .form-row{ grid-template-columns:1fr; }
-    .coverage-grid{ grid-template-columns:1fr; }
+    .hero{ min-height:auto; }
+    .hero-left{ padding:64px 6% 56px; }
+    .hero-left .location-tag{ font-size:.7rem; padding:6px 12px; }
+    .hero-left h1{ font-size:clamp(2rem, 9vw, 2.8rem); }
+    .hero-left p{ font-size:1rem; line-height:1.7; }
+    .hero-right{ padding:24px 6% 56px; }
+    .hero-card{ border-radius:20px; }
+    .hero-card img{ height:220px; }
+    .hero-card-content{ padding:24px; }
+    .hero-card-content h3{ font-size:1.4rem; }
+
+    .services, .process, .coverage, .faq-section{ padding:60px 5%; }
+    .section-header{ margin-bottom:40px; }
+    .section-header h2,
+    .split-content h2,
+    .cta-band h2{ font-size:1.7rem; }
+    .section-header p{ font-size:.95rem; }
+
+    .service-grid{ grid-template-columns:1fr; gap:18px; }
+    .service-card{ padding:30px 24px; }
+    .service-icon{ width:64px; height:64px; font-size:1.6rem; margin-bottom:20px; }
+
+    .split-content{ padding:60px 6%; }
+    .split-image{ min-height:240px; }
+
+    .coverage-grid{ grid-template-columns:repeat(2,1fr); gap:12px; }
+    .coverage-item{ padding:16px 12px; font-size:.82rem; }
+
+    .faq-item{ padding:24px; }
+
+    .cta-band{ padding:56px 5%; }
+
+    .footer-grid{ grid-template-columns:1fr; gap:36px; }
+    footer{ padding:56px 5% 24px; }
+
+    .hero-buttons{ flex-direction:column; width:100%; }
+    .primary-btn, .secondary-btn{
+        width:100%;
+        text-align:center;
+        padding:16px 24px;
+        font-size:.9rem;
+    }
+
+    .modal{ padding:28px 22px; border-radius:16px; }
+    .modal h2{ font-size:1.4rem; }
+    .form-row{ grid-template-columns:1fr; gap:0; }
+}
+
+@media(max-width:480px){
+    .topbar{ padding:12px 4%; }
+    .logo h2{ font-size:1.05rem; }
+    .logo span{ font-size:.6rem; letter-spacing:.5px; }
+    .logo-icon{ width:38px; height:38px; font-size:1rem; border-radius:8px; }
+    .header-actions{ gap:6px; }
+    .call-btn{ padding:10px 14px; font-size:.8rem; border-radius:10px; }
+
+    .hero-left{ padding:48px 6% 40px; }
+    .hero-left h1{ font-size:clamp(1.8rem, 10vw, 2.4rem); }
+    .hero-left p{ margin-top:18px; }
+    .hero-buttons{ margin-top:28px; gap:12px; }
+
+    .alert-strip{ padding:16px 14px; font-size:.78rem; letter-spacing:.4px; }
+
+    .section-header h2,
+    .split-content h2,
+    .cta-band h2{ font-size:1.5rem; }
+
+    .modal{ padding:24px 18px; }
+    .modal h2{ font-size:1.25rem; }
+}
+
+/* Larger tap targets globally on touch devices */
+@media (hover: none) and (pointer: coarse){
+    nav a, .footer-col a, .socials a, .modal-close{
+        min-height:44px;
+        display:flex;
+        align-items:center;
+    }
+    .footer-col li{ padding:4px 0; }
 }
 
 </style>
@@ -893,16 +1044,23 @@ footer{
                 <span>BATON ROUGE REFRIGERATION RENTALS</span>
             </div>
         </div>
-        <nav>
+        <nav id="primaryNav">
             <a href="#">Home</a>
             <a href="#services">Rental Units</a>
             <a href="#emergency">Emergency Service</a>
             <a href="#coverage">Coverage</a>
             <a href="#contact">Contact</a>
         </nav>
-        <a href="tel:" class="call-btn" data-phone-link>
-            <i class="fa-solid fa-phone"></i> CALL: <span data-phone-display></span>
-        </a>
+        <div class="header-actions">
+            <a href="tel:" class="call-btn" data-phone-link aria-label="Call dispatch">
+                <i class="fa-solid fa-phone"></i>
+                <span class="call-btn-label">CALL: <span data-phone-display></span></span>
+                <span class="call-btn-short">Call</span>
+            </a>
+            <button type="button" class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="primaryNav">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
     </div>
 </header>
 
@@ -1251,6 +1409,25 @@ const POLAR_REEF_CONFIG = {
     });
     document.querySelectorAll('[data-phone-display]').forEach(el => {
         el.textContent = POLAR_REEF_CONFIG.PHONE_DISPLAY;
+    });
+})();
+
+/* Mobile hamburger menu */
+(function setupHamburger(){
+    const btn = document.getElementById('hamburger');
+    const nav = document.getElementById('primaryNav');
+    if (!btn || !nav) return;
+    btn.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        btn.classList.toggle('open', open);
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', () => {
+            nav.classList.remove('open');
+            btn.classList.remove('open');
+            btn.setAttribute('aria-expanded', 'false');
+        });
     });
 })();
 
